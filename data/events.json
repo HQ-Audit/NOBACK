@@ -1,51 +1,6 @@
 {
-  "updatedAt": "2026-11-28T01:46:01.589Z",
+  "updatedAt": "2026-11-29T00:12:27.534Z",
   "events": [
-    {
-      "name": "목욕런 2026",
-      "date": "2026-11-28",
-      "location": "월드컵공원 평화의 광장",
-      "category": "로드",
-      "distance": "10km / 5km",
-      "note": "마라톤온라인 대회 일정 기반입니다.",
-      "url": "http://mokyokrun.shop"
-    },
-    {
-      "name": "2026 착한서구 공부방 기부앤런",
-      "date": "2026-11-28",
-      "location": "영산강 자전거길(극락교~서창교",
-      "category": "로드",
-      "distance": "10km / 5km",
-      "note": "마라톤온라인 대회 일정 기반입니다.",
-      "url": "http://기부앤런.kr"
-    },
-    {
-      "name": "2026 SPOTV NIGHT RUN",
-      "date": "2026-11-28",
-      "location": "렛츠런파크 서울",
-      "category": "로드",
-      "distance": "7km코스 / 3.5km코스 / 패밀리런",
-      "note": "마라톤온라인 대회 일정 기반입니다.",
-      "url": "http://spotvrun.co.kr"
-    },
-    {
-      "name": "2026 평화런",
-      "date": "2026-11-28",
-      "location": "여의도공원 문화의마당",
-      "category": "로드",
-      "distance": "10km / 5km",
-      "note": "마라톤온라인 대회 일정 기반입니다.",
-      "url": "http://www.peacerun.kr"
-    },
-    {
-      "name": "2026 남원 춘향 전국 마라톤대회",
-      "date": "2026-11-28",
-      "location": "남원 종합스포츠타운 운동장",
-      "category": "로드",
-      "distance": "풀 / 하프 / 10km / 5km",
-      "note": "마라톤온라인 대회 일정 기반입니다.",
-      "url": "http://mara1080.com/event/c2cec79b-c38a-4832-bf4f-7ecb499cdcd5/guide/overview"
-    },
     {
       "name": "2026 서울사랑마라톤",
       "date": "2026-11-29",
