@@ -1,78 +1,6 @@
 {
-  "updatedAt": "2026-11-29T00:12:27.534Z",
+  "updatedAt": "2026-11-30T01:04:43.017Z",
   "events": [
-    {
-      "name": "2026 서울사랑마라톤",
-      "date": "2026-11-29",
-      "location": "서울 성북구 석관동",
-      "category": "로드",
-      "distance": "하프 / 10km / 5km",
-      "note": "마라톤온라인 대회 일정 기반입니다.",
-      "url": "http://seoulloverun.com"
-    },
-    {
-      "name": "제9회 광진구청장배 육상대회",
-      "date": "2026-11-29",
-      "location": "중곡동 중랑천 물놀이장 옆",
-      "category": "로드",
-      "distance": "10km",
-      "note": "마라톤온라인 대회 일정 기반입니다.",
-      "url": "http://ksgaaf.co.kr/"
-    },
-    {
-      "name": "2026 원주 치악마라톤",
-      "date": "2026-11-29",
-      "location": "원주종합운동장",
-      "category": "로드",
-      "distance": "하프 / 10km / 5km",
-      "note": "마라톤온라인 대회 일정 기반입니다.",
-      "url": "http://wonju.raceplan.co.kr/"
-    },
-    {
-      "name": "가야왕도 김해 전국어울림 마라톤대회",
-      "date": "2026-11-29",
-      "location": "가동교차로 (김해시 한림면 가동리)",
-      "category": "로드",
-      "distance": "하프 / 10km / 5km",
-      "note": "마라톤온라인 대회 일정 기반입니다.",
-      "url": "http://gimhaemarathon.imweb.me/"
-    },
-    {
-      "name": "제14회 안중근 평화 마라톤",
-      "date": "2026-11-29",
-      "location": "신정교하부 육상트랙구장",
-      "category": "로드",
-      "distance": "하프 / 10km / 5km",
-      "note": "마라톤온라인 대회 일정 기반입니다.",
-      "url": "http://ajgrun.kr"
-    },
-    {
-      "name": "2026 새한미디어 마라톤",
-      "date": "2026-11-29",
-      "location": "평화의공원 평화광장",
-      "category": "로드",
-      "distance": "하프 / 10km / 5km",
-      "note": "마라톤온라인 대회 일정 기반입니다.",
-      "url": "http://sh-run.co.kr/"
-    },
-    {
-      "name": "2026 천안 희망나눔 마라톤",
-      "date": "2026-11-29",
-      "location": "천안 독립기념관",
-      "category": "로드",
-      "distance": "10km / 5km / 3.56KM 걷기",
-      "note": "마라톤온라인 대회 일정 기반입니다.",
-      "url": "http://runwithus.co.kr"
-    },
-    {
-      "name": "2026 정읍공동체 프리마켓 마라톤",
-      "date": "2026-11-29",
-      "location": "정읍천변 어린이전용축구장",
-      "category": "로드",
-      "distance": "10km / 5km / 5km가족부(2인1조) / 10km 단체전(3인1조)",
-      "note": "마라톤온라인 대회 일정 기반입니다.",
-      "url": "http://www.xn--ob0bs4k27c8xc9da633vynbkyur2ft5hckl.kr/"
-    },
     {
       "name": "2026 모악트레일런",
       "date": "2026-12-05",
@@ -378,6 +306,15 @@
       "distance": "하프 / 10km / 5km",
       "note": "마라톤온라인 대회 일정 기반입니다.",
       "url": "http://polarbearrun.kr"
+    },
+    {
+      "name": "스노우 트레일 런 태백 2027",
+      "date": "2027-01-24",
+      "location": "태백 고원체육관",
+      "category": "트레일",
+      "distance": "17k / 30k",
+      "note": "마라톤온라인 대회 일정 기반입니다.",
+      "url": "http://snowtrail.kr"
     }
   ]
 }
