@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-01T08:49:21.025Z",
+  "updatedAt": "2026-12-02T15:24:44.441Z",
   "events": [
     {
       "name": "2026 모악트레일런",
@@ -315,6 +315,33 @@
       "distance": "17k / 30k",
       "note": "마라톤온라인 대회 일정 기반입니다.",
       "url": "http://snowtrail.kr"
+    },
+    {
+      "name": "대관령시리즈 겨울편 트레일런&트레킹",
+      "date": "2027-01-30",
+      "location": "대관령 하늘목장",
+      "category": "트레일",
+      "distance": "10km / 5km / 600m / 1.2km",
+      "note": "마라톤온라인 대회 일정 기반입니다.",
+      "url": "http://daegwallyeongrun.com/ko"
+    },
+    {
+      "name": "2027 동계훈련마라톤대회",
+      "date": "2027-01-30",
+      "location": "화성궁평항일원",
+      "category": "로드",
+      "distance": "하프 / 10km / 32km",
+      "note": "마라톤온라인 대회 일정 기반입니다.",
+      "url": "http://kihogprun.co.kr"
+    },
+    {
+      "name": "2027 평창 대관령 알몸마라톤",
+      "date": "2027-01-31",
+      "location": "대관령눈꽃축제장",
+      "category": "로드",
+      "distance": "10km / 5km",
+      "note": "마라톤온라인 대회 일정 기반입니다.",
+      "url": "http://mara1080.com/event/d243ad5f-f193-4e72-9c7e-c46969437cf8"
     }
   ]
 }
