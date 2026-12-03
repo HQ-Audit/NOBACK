@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-02T15:24:44.441Z",
+  "updatedAt": "2026-12-03T20:03:50.006Z",
   "events": [
     {
       "name": "2026 모악트레일런",
@@ -90,15 +90,6 @@
       "distance": "하프 / 10km",
       "note": "마라톤온라인 대회 일정 기반입니다.",
       "url": "http://roadracing.co.kr/"
-    },
-    {
-      "name": "2026 대전보문산트레일",
-      "date": "2026-12-06",
-      "location": "오월드 주차장",
-      "category": "트레일",
-      "distance": "15km / 10km",
-      "note": "마라톤온라인 대회 일정 기반입니다.",
-      "url": "http://www.mtrailrun.kr/"
     },
     {
       "name": "2026 부산브릿지 마라톤",
@@ -270,6 +261,15 @@
       "distance": "10km / 5km",
       "note": "마라톤온라인 대회 일정 기반입니다.",
       "url": "http://r.dgrunner.co.kr"
+    },
+    {
+      "name": "2027 서울 불암산트레일",
+      "date": "2027-01-09",
+      "location": "불암산자연공원관리사무소",
+      "category": "트레일",
+      "distance": "12km",
+      "note": "마라톤온라인 대회 일정 기반입니다.",
+      "url": "http://www.mtrailrun.kr/"
     },
     {
       "name": "제19회 제천의림지삼한초록길 알몸마라톤",
