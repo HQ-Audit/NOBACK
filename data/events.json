@@ -1,60 +1,6 @@
 {
-  "updatedAt": "2026-12-05T01:31:11.300Z",
+  "updatedAt": "2026-12-06T00:45:13.892Z",
   "events": [
-    {
-      "name": "2026 모악트레일런",
-      "date": "2026-12-05",
-      "location": "대한민국술테마박물관",
-      "category": "트레일",
-      "distance": "23K / 10K",
-      "note": "마라톤온라인 대회 일정 기반입니다.",
-      "url": "http://samsam3315.imweb.me/75"
-    },
-    {
-      "name": "2026 허그런(HUG RUN)",
-      "date": "2026-12-05",
-      "location": "상암 월드컵공원 평화광장",
-      "category": "로드",
-      "distance": "10km / 5km",
-      "note": "마라톤온라인 대회 일정 기반입니다.",
-      "url": "http://hugrun.kr"
-    },
-    {
-      "name": "제4회 가든파이브 라이프 레이스",
-      "date": "2026-12-05",
-      "location": "서울 가든파이브라이프 중앙광장",
-      "category": "로드",
-      "distance": "하프 / 10km / 5km / 마니아",
-      "note": "마라톤온라인 대회 일정 기반입니다.",
-      "url": "http://www.irunman.kr"
-    },
-    {
-      "name": "전국마라톤협회 2026 골드런 레이스",
-      "date": "2026-12-05",
-      "location": "금산세계인삼엑스포광장",
-      "category": "로드",
-      "distance": "하프 / 10km / 5km",
-      "note": "마라톤온라인 대회 일정 기반입니다.",
-      "url": "http://mara1080.com/event/df4b4e7d-4fbc-4843-858c-f15c032e92cb"
-    },
-    {
-      "name": "2026 유관순 평화 마라톤",
-      "date": "2026-12-05",
-      "location": "천안 독립기념관 겨레의 큰 마",
-      "category": "로드",
-      "distance": "10km / 5km",
-      "note": "마라톤온라인 대회 일정 기반입니다.",
-      "url": "http://ryugwansun.co.kr/"
-    },
-    {
-      "name": "제23회 한강시민마라톤",
-      "date": "2026-12-05",
-      "location": "여의도 물빛무대 앞 광장",
-      "category": "로드",
-      "distance": "하프 / 10km / 5km",
-      "note": "마라톤온라인 대회 일정 기반입니다.",
-      "url": "http://www.hangangmarathon.kr/"
-    },
     {
       "name": "제1회 정읍 고향사랑기부마라톤",
       "date": "2026-12-06",
