@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T00:56:27.255Z",
+  "updatedAt": "2026-12-08T06:20:46.935Z",
   "events": [
     {
       "name": "2026 평창 스노우런",
@@ -153,6 +153,15 @@
       "distance": "10km / 5km",
       "note": "마라톤온라인 대회 일정 기반입니다.",
       "url": "http://r.dgrunner.co.kr"
+    },
+    {
+      "name": "2027 네버스탑 1500K 돌파 팀 마라톤",
+      "date": "2027-01-04",
+      "location": "전국",
+      "category": "로드",
+      "distance": "팀마라톤1500K",
+      "note": "마라톤온라인 대회 일정 기반입니다.",
+      "url": "http://comport.kr/sub/NEVERSTOP/index.html"
     },
     {
       "name": "2027 서울 불암산트레일",
