@@ -1,60 +1,6 @@
 {
-  "updatedAt": "2026-12-12T09:59:55.460Z",
+  "updatedAt": "2026-12-13T07:51:31.553Z",
   "events": [
-    {
-      "name": "2026 평창 스노우런",
-      "date": "2026-12-12",
-      "location": "알펜시아 스키점프센터",
-      "category": "로드",
-      "distance": "15km / 7.5km",
-      "note": "마라톤온라인 대회 일정 기반입니다.",
-      "url": "http://order.doortoout.com/12/8/78"
-    },
-    {
-      "name": "2026 연합뉴스 하남 국제 트레일런 페스티벌",
-      "date": "2026-12-12",
-      "location": "미사경정공원 및 하남시 일대",
-      "category": "트레일",
-      "distance": "10km / 5km / 15km / 28km",
-      "note": "마라톤온라인 대회 일정 기반입니다.",
-      "url": "http://yhitf.co.kr"
-    },
-    {
-      "name": "2026 소년소녀 가장 돕기 기부런",
-      "date": "2026-12-12",
-      "location": "상암동 평화광장",
-      "category": "로드",
-      "distance": "10km / 5km / 걷기",
-      "note": "마라톤온라인 대회 일정 기반입니다.",
-      "url": "http://gibukidsrun.kr"
-    },
-    {
-      "name": "화성레이스",
-      "date": "2026-12-12",
-      "location": "봉담2생태체육공원",
-      "category": "로드",
-      "distance": "10km / 5km",
-      "note": "마라톤온라인 대회 일정 기반입니다.",
-      "url": "http://hwaseongrace.com"
-    },
-    {
-      "name": "2026 ONE MORE RUN",
-      "date": "2026-12-12",
-      "location": "영종구 씨사이드파크 일원",
-      "category": "로드",
-      "distance": "하프 / 10km / 5km",
-      "note": "마라톤온라인 대회 일정 기반입니다.",
-      "url": "http://www.omrun.co.kr"
-    },
-    {
-      "name": "2026 성남 헤리티지 런",
-      "date": "2026-12-12",
-      "location": "탄천종합운동장",
-      "category": "로드",
-      "distance": "10km / 5km",
-      "note": "마라톤온라인 대회 일정 기반입니다.",
-      "url": "http://charun.co.kr"
-    },
     {
       "name": "제2회 일자산TRAL RUNNING",
       "date": "2026-12-13",
@@ -153,15 +99,6 @@
       "distance": "팀마라톤1500K",
       "note": "마라톤온라인 대회 일정 기반입니다.",
       "url": "http://comport.kr/sub/NEVERSTOP/index.html"
-    },
-    {
-      "name": "2027 서울 불암산트레일",
-      "date": "2027-01-09",
-      "location": "불암산자연공원관리사무소",
-      "category": "트레일",
-      "distance": "12km",
-      "note": "마라톤온라인 대회 일정 기반입니다.",
-      "url": "http://www.mtrailrun.kr/"
     },
     {
       "name": "제19회 제천의림지삼한초록길 알몸마라톤",
