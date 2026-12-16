@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-15T14:32:43.528Z",
+  "updatedAt": "2026-12-16T08:53:12.581Z",
   "events": [
     {
       "name": "2026금산 송년 무료 초청 마라톤 축제",
@@ -135,6 +135,15 @@
       "distance": "10km / 5km",
       "note": "마라톤온라인 대회 일정 기반입니다.",
       "url": "http://mara1080.com/event/d243ad5f-f193-4e72-9c7e-c46969437cf8"
+    },
+    {
+      "name": "2027 전마협 고흥 누리호 마라톤대회",
+      "date": "2027-02-13",
+      "location": "고흥만 수변노을공원",
+      "category": "로드",
+      "distance": "10km / 5km",
+      "note": "마라톤온라인 대회 일정 기반입니다.",
+      "url": "http://mara1080.com/event/c0c0a4a4-eb54-4f93-a0b8-f21d9b2bd168"
     }
   ]
 }
