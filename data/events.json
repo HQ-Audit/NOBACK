@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T08:53:12.581Z",
+  "updatedAt": "2026-12-17T00:43:19.951Z",
   "events": [
     {
       "name": "2026금산 송년 무료 초청 마라톤 축제",
@@ -144,6 +144,24 @@
       "distance": "10km / 5km",
       "note": "마라톤온라인 대회 일정 기반입니다.",
       "url": "http://mara1080.com/event/c0c0a4a4-eb54-4f93-a0b8-f21d9b2bd168"
+    },
+    {
+      "name": "2027 초코런",
+      "date": "2027-02-14",
+      "location": "신정교하부육상트랙구장",
+      "category": "로드",
+      "distance": "10km / 5km",
+      "note": "마라톤온라인 대회 일정 기반입니다.",
+      "url": "http://www.chocorun.kr/"
+    },
+    {
+      "name": "2027 대구 붕어빵트레일",
+      "date": "2027-02-14",
+      "location": "앞산 강당골입구",
+      "category": "트레일",
+      "distance": "22km / 10km",
+      "note": "마라톤온라인 대회 일정 기반입니다.",
+      "url": "http://www.mtrailrun.kr/"
     }
   ]
 }
