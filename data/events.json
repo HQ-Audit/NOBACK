@@ -1,15 +1,6 @@
 {
-  "updatedAt": "2026-12-25T23:16:36.226Z",
+  "updatedAt": "2026-12-26T22:37:15.432Z",
   "events": [
-    {
-      "name": "경주 통포트레일",
-      "date": "2026-12-27",
-      "location": "경주남산 통일전주차장",
-      "category": "트레일",
-      "distance": "18km / 10km",
-      "note": "마라톤온라인 대회 일정 기반입니다.",
-      "url": "http://www.mtrailrun.kr/"
-    },
     {
       "name": "대회취소",
       "date": "2026-12-28",
