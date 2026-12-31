@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T00:18:44.668Z",
+  "updatedAt": "2026-12-31T23:58:34.418Z",
   "events": [
     {
       "name": "2027 제11회 새해일출런",
@@ -261,6 +261,33 @@
       "distance": "20km / 12km",
       "note": "마라톤온라인 대회 일정 기반입니다.",
       "url": "http://www.mtrailrun.kr/"
+    },
+    {
+      "name": "3·1절 108주년 기념 마라톤",
+      "date": "2027-03-01",
+      "location": "국립인천대학교 송도캠퍼스 동문",
+      "category": "로드",
+      "distance": "하프 / 10km / 5km",
+      "note": "마라톤온라인 대회 일정 기반입니다.",
+      "url": "http://31day.co.kr/"
+    },
+    {
+      "name": "서대문독립민주마라톤",
+      "date": "2027-03-01",
+      "location": "서대문형무소공원",
+      "category": "로드",
+      "distance": "10km / 5km / 3.1km 걷기",
+      "note": "마라톤온라인 대회 일정 기반입니다.",
+      "url": "http://sdmrun.com"
+    },
+    {
+      "name": "2027 머니투데이방송 삼일절 마라톤",
+      "date": "2027-03-01",
+      "location": "뚝섬한강공원 수변무대",
+      "category": "로드",
+      "distance": "하프 / 10km / 5km",
+      "note": "마라톤온라인 대회 일정 기반입니다.",
+      "url": "http://mara1080.com/event/83acaaf1-1e30-411a-ac71-5e909ba1f7d9"
     }
   ]
 }
