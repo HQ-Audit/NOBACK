@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T00:04:47.761Z",
+  "updatedAt": "2026-12-31T00:18:44.668Z",
   "events": [
     {
       "name": "2027 제11회 새해일출런",
@@ -207,6 +207,60 @@
       "distance": "하프 / 10km / 5km / 32km",
       "note": "마라톤온라인 대회 일정 기반입니다.",
       "url": "http://dkrun.co.kr"
+    },
+    {
+      "name": "2027 정읍동학마라톤",
+      "date": "2027-02-28",
+      "location": "정읍 체육트레이닝센터(운동장)",
+      "category": "로드",
+      "distance": "풀 / 10km / 5km / 30km",
+      "note": "마라톤온라인 대회 일정 기반입니다.",
+      "url": "http://jp.myrunup.kr"
+    },
+    {
+      "name": "제11회 산불조심한국 서울마라톤",
+      "date": "2027-02-28",
+      "location": "수서 광평교",
+      "category": "로드",
+      "distance": "풀 / 하프 / 10km / 6km",
+      "note": "마라톤온라인 대회 일정 기반입니다.",
+      "url": "http://www.nobulrun.com/"
+    },
+    {
+      "name": "2027 경기수원국제하프마라톤",
+      "date": "2027-02-28",
+      "location": "수원종합운동장",
+      "category": "로드",
+      "distance": "하프 / 10km / 5km",
+      "note": "마라톤온라인 대회 일정 기반입니다.",
+      "url": "http://ggimarathon.com"
+    },
+    {
+      "name": "2027 대구마라톤",
+      "date": "2027-02-28",
+      "location": "국채보상운동기념공원",
+      "category": "로드",
+      "distance": "풀 / 10km / 5km",
+      "note": "마라톤온라인 대회 일정 기반입니다.",
+      "url": "http://daegumarathon.daegu.go.kr"
+    },
+    {
+      "name": "전북특별자치도 3.1절 마라톤",
+      "date": "2027-02-28",
+      "location": "전주월드컵경기장",
+      "category": "로드",
+      "distance": "하프 / 10km / 5km / 31km",
+      "note": "마라톤온라인 대회 일정 기반입니다.",
+      "url": "http://jbrun31.com"
+    },
+    {
+      "name": "부산 회동호트레일",
+      "date": "2027-02-28",
+      "location": "선한청지기교회앞 소공원",
+      "category": "트레일",
+      "distance": "20km / 12km",
+      "note": "마라톤온라인 대회 일정 기반입니다.",
+      "url": "http://www.mtrailrun.kr/"
     }
   ]
 }
